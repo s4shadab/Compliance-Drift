@@ -1,0 +1,5 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mdn__mcp,get_doc.fetched,glean/metrics.yml,event,1775819463,,1,1,1,1,1,never,,1775819463,1775819463,1775819463,0.0,0.0,11.11,0,0,0,never,,1776779414,0,interaction
+mdn__mcp,search.completed,glean/metrics.yml,event,1775819463,,1,1,1,1,1,never,,1775819463,1775819463,1775819463,0.0,0.0,11.11,0,0,0,never,,1776779414,0,interaction
+mdn__mcp,get_compat.fetched,glean/metrics.yml,event,1775819463,,1,1,1,1,1,never,,1775819463,1775819463,1775819463,0.0,0.0,11.11,0,0,0,never,,1776779414,0,interaction
+mdn__mcp,error.silent_error,glean/metrics.yml,event,1775819463,,1,1,1,1,1,never,,1775819463,1775819463,1775819463,0.0,0.0,11.11,0,0,0,never,,1776779414,0,technical

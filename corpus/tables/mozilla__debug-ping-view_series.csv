@@ -1,0 +1,4 @@
+repo,commit,t,date,files,metrics,nocls,expired,norev,noown
+mozilla__debug-ping-view,015b7e0c3a0a993aab5301ca605db92c3d663d0d,1694681625,2023-09-14,1,1,0,0,0,0
+mozilla__debug-ping-view,f22e69d9329f60c518711757a967f32540d7d1f4,1695134767,2023-09-19,1,2,0,0,0,0
+mozilla__debug-ping-view,89eaa94cdff7a0bb9783e19cb01051164d96a1ef,1710923875,2024-03-20,1,1,0,0,0,0

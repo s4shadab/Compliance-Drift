@@ -1,0 +1,8 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla__experimenter,cirrus_events.enrollment,cirrus/server/glean/metrics.yaml,event,1689010499,,1,1,1,1,1,never,,1689010499,1689010499,1689010499,0.0,0.0,912.14,0,0,0,never,,1767819425,0,technical
+mozilla__experimenter,cirrus_events.enrollment_status,cirrus/server/telemetry/metrics.yaml,event,1700087528,,1,1,1,1,1,never,,1700087528,1700087528,1700087528,0.0,0.0,783.93,0,0,0,never,,1767819425,0,technical
+mozilla__experimenter,cirrus_events.instance_name,cirrus/server/telemetry/metrics.yaml,string,1703007726,,1,1,1,1,1,never,,1703007726,1703007726,1703007726,0.0,0.0,750.14,0,0,0,never,,1767819425,0,technical
+mozilla__experimenter,url.path,experimenter/experimenter/telemetry/metrics.yaml,string,1761068460,,1,1,1,1,1,never,,1761068460,1761068460,1761068460,0.0,0.0,78.14,0,0,0,never,,1767819425,0,interaction
+mozilla__experimenter,nimbus.nimbus_user_id,experimenter/experimenter/telemetry/metrics.yaml,string,1761068460,,1,1,1,1,1,never,,1761068460,1761068460,1761068460,0.0,0.0,78.14,0,0,0,never,,1767819425,0,technical
+mozilla__experimenter,nimbus.enrollments,experimenter/experimenter/telemetry/metrics.yaml,object,1761068460,,1,1,1,1,1,never,,1761068460,1761068460,1761068460,0.0,0.0,78.14,0,0,0,never,,1767819425,0,technical
+mozilla__experimenter,data_collection.opt_out,experimenter/experimenter/telemetry/metrics.yaml,event,1761068460,1761844954,0,1,1,1,1,never,,1761068460,1761068460,1761068460,0.0,0.0,8.99,0,0,0,never,,1767819425,0,technical

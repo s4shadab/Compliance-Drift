@@ -1,0 +1,12 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla__bedrock,page.viewed,glean/metrics.yaml,datetime,1652692454,1718767358,0,1,1,1,1,never,,1652692454,1652692454,1652692454,0.0,0.0,764.76,0,0,0,never,,1791188583,0,web_activity
+mozilla__bedrock,page.path,glean/metrics.yaml,string,1652692454,1718767358,0,1,1,1,1,never,,1652692454,1652692454,1652692454,0.0,0.0,764.76,0,0,0,never,,1791188583,0,web_activity
+mozilla__bedrock,page.locale,glean/metrics.yaml,string,1652692454,1718767358,0,1,1,1,1,never,,1652692454,1652692454,1652692454,0.0,0.0,764.76,0,0,0,never,,1791188583,0,web_activity
+mozilla__bedrock,page.query_params,glean/metrics.yaml,labeled_string,1652692454,1718767358,0,0,1,1,1,never,,,1652692454,1652692454,764.76,0.0,764.76,0,0,0,never,,1791188583,0,
+mozilla__bedrock,page.referrer,glean/metrics.yaml,string,1652692454,1718767358,0,1,1,1,1,never,,1652692454,1652692454,1652692454,0.0,0.0,764.76,0,0,0,never,,1791188583,0,web_activity
+mozilla__bedrock,page.page_event,glean/metrics.yaml,event,1652692454,1694096432,0,1,1,1,1,never,,1652692454,1652692454,1652692454,0.0,0.0,479.21,0,0,0,never,,1791188583,0,web_activity
+mozilla__bedrock,element.clicked,glean/metrics.yaml,event,1652692454,1718353755,0,1,1,1,1,never,,1652692454,1652692454,1652692454,0.0,0.0,759.97,0,0,0,never,,1791188583,0,web_activity
+mozilla__bedrock,page.http_status,glean/metrics.yaml,string,1692231785,1718767358,0,1,1,1,1,never,,1692231785,1692231785,1692231785,0.0,0.0,307.12,0,0,0,never,,1791188583,0,technical
+mozilla__bedrock,page.hit,glean/metrics.yaml,event,1694096432,1704276397,0,1,1,1,1,never,,1694096432,1694096432,1694096432,0.0,0.0,117.82,0,0,0,never,,1791188583,0,"technical,web_activity"
+mozilla__bedrock,page.interaction,glean/metrics.yaml,event,1694096432,1791188583,0,1,1,1,1,never,,1694096432,1694096432,1694096432,0.0,0.0,1123.75,0,0,0,never,,1791188583,0,web_activity
+mozilla__bedrock,page.non_interaction,glean/metrics.yaml,event,1694096432,1791188583,0,1,1,1,1,never,,1694096432,1694096432,1694096432,0.0,0.0,1123.75,0,0,0,never,,1791188583,0,"technical,web_activity"

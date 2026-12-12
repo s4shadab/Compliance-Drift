@@ -1,0 +1,8 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla-services__syncstorage-rs,syncstorage.sync_event,glean/metrics.yaml,event,1728684411,1732662278,0,0,1,1,1,never,,,1728684411,1728684411,46.04,0.0,46.04,0,0,0,never,,1732737230,0,
+mozilla-services__syncstorage-rs,syncstorage.hashed_fxa_uid,glean/metrics.yaml,uuid,1728684411,,1,0,1,1,1,never,,,1728684411,1728684411,46.91,0.0,46.91,0,0,0,never,,1732737230,0,
+mozilla-services__syncstorage-rs,syncstorage.platform,glean/metrics.yaml,string,1728684411,,1,0,1,1,1,never,,,1728684411,1728684411,46.91,0.0,46.91,0,0,0,never,,1732737230,0,
+mozilla-services__syncstorage-rs,syncstorage.device_family,glean/metrics.yaml,string,1728684411,,1,0,1,1,1,never,,,1728684411,1728684411,46.91,0.0,46.91,0,0,0,never,,1732737230,0,
+mozilla-services__syncstorage-rs,syncstorage.collection,glean/metrics.yaml,string,1728684411,1729882894,0,0,1,1,1,never,,,1728684411,1728684411,13.87,0.0,13.87,0,0,0,never,,1732737230,0,
+mozilla-services__syncstorage-rs,syncstorage.hashed_device_id,glean/metrics.yaml,string,1729882894,,1,0,1,1,1,never,,,1729882894,1729882894,33.04,0.0,33.04,0,0,0,never,,1732737230,0,
+mozilla-services__syncstorage-rs,syncstorage.get_collections,glean/metrics.yaml,event,1732662278,,1,0,1,1,1,never,,,1732662278,1732662278,0.87,0.0,0.87,0,0,0,never,,1732737230,0,

@@ -1,0 +1,7 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+MozillaSocial__mastodon,identifiers.fxa_account_id,.glean/metrics.yaml,string,1698443992,,1,0,1,1,1,never,,,1698443992,1698443992,39.17,0.0,39.17,0,0,1,never,,1701914976,0,
+MozillaSocial__mastodon,identifiers.mastodon_account_id,.glean/metrics.yaml,string,1698443992,,1,0,1,1,1,never,,,1698443992,1698443992,39.17,0.0,39.17,0,0,1,never,,1701914976,0,
+MozillaSocial__mastodon,identifiers.mastodon_account_handle,.glean/metrics.yaml,string,1698443992,,1,0,1,1,1,never,,,1698443992,1698443992,39.17,0.0,39.17,0,0,1,never,,1701914976,0,
+MozillaSocial__mastodon,identifiers.adjust_device_id,.glean/metrics.yaml,string,1698443992,,1,0,1,1,1,never,,,1698443992,1698443992,39.17,0.0,39.17,0,0,1,never,,1701914976,0,
+MozillaSocial__mastodon,identifiers.user_agent,.glean/metrics.yaml,string,1698443992,,1,0,1,1,1,never,,,1698443992,1698443992,39.17,0.0,39.17,0,0,1,never,,1701914976,0,
+MozillaSocial__mastodon,backend.object_update,.glean/metrics.yaml,event,1698443992,,1,0,1,1,1,never,,,1698443992,1698443992,39.17,0.0,39.17,0,0,1,never,,1701914976,0,

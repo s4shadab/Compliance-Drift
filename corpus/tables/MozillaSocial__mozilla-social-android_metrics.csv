@@ -1,0 +1,16 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+MozillaSocial__mozilla-social-android,app.opened,core/analytics/metrics.yaml,event,1696442046,1698175740,0,1,1,1,1,never,,1696442046,1696442046,1696442046,0.0,0.0,20.07,0,0,0,never,,1717092167,0,interaction
+MozillaSocial__mozilla-social-android,identifiers.fxa_account_id,core/analytics/metrics.yaml,string,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,identifiers.mastodon_account_id,core/analytics/metrics.yaml,string,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,identifiers.mastodon_account_handle,core/analytics/metrics.yaml,string,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,identifiers.adjust_device_id,core/analytics/metrics.yaml,string,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,identifiers.user_agent,core/analytics/metrics.yaml,string,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,ui.impression,core/analytics/metrics.yaml,event,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,ui.engagement,core/analytics/metrics.yaml,event,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,web.page_url,core/analytics/metrics.yaml,string,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,web.referrer_url,core/analytics/metrics.yaml,string,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,web.page_view,core/analytics/metrics.yaml,event,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,web.link_click,core/analytics/metrics.yaml,event,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,backend.object_update,core/analytics/metrics.yaml,event,1698175740,1717092167,0,0,1,1,1,never,,,1698175740,1698175740,218.94,0.0,218.94,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,mobile.app_open,core/analytics/metrics.yaml,event,1701807571,1717092167,0,0,1,1,1,never,,,1701807571,1701807571,176.91,0.0,176.91,0,0,0,never,,1717092167,0,
+MozillaSocial__mozilla-social-android,mobile.app_background,core/analytics/metrics.yaml,event,1701807571,1717092167,0,0,1,1,1,never,,,1701807571,1701807571,176.91,0.0,176.91,0,0,0,never,,1717092167,0,

@@ -1,0 +1,6 @@
+repo,commit,t,date,files,metrics,nocls,expired,norev,noown
+mozilla__mozregression,ad72896e1bd294685544dd593fd0c19b7fe9a231,1586357939,2020-04-08,1,2,2,0,0,0
+mozilla__mozregression,4a33708c2e39e88db9cd6995f00a1b7868325e13,1594737596,2020-07-14,1,6,6,0,0,0
+mozilla__mozregression,d9796770fc6c914fb957f3fade221f64e4107570,1645098645,2022-02-17,1,6,6,0,0,0
+mozilla__mozregression,1e119d7a9ea66ab9fdaceb78abd34021dab8ed03,1677776951,2023-03-02,1,6,6,0,0,0
+mozilla__mozregression,d61e24264bc4408c3c1f13b56f245a0c30b26ad3,1686596613,2023-06-12,1,11,11,0,0,0

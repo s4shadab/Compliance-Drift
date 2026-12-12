@@ -1,0 +1,29 @@
+repos 37 metrics 3014 versions 1676 span 2018-11-27 2026-12-11 metric-days 1994071
+classification, all                    n= 3014 at creation  1794 ( 59.5%) later  450 never  770 | lag median 209 d, p90 488 d
+classification, after adoption         n= 2236 at creation  1671 ( 74.7%) later    2 never  563 | lag median 183 d, p90 183 d
+classification, before adoption        n=  778 at creation   123 ( 15.8%) later  448 never  207 | lag median 209 d, p90 488 d
+privacy review, all                    n= 3014 at creation  2994 ( 99.3%) later    9 never   11 | lag median 1 d, p90 14 d
+owner, all                             n= 3014 at creation  3014 (100.0%) later    0 never    0 | lag median nan d, p90 nan d
+unclassified metric-days share: all 35.7%, post-adoption metrics 35.1%
+expiry kind at creation: {'date': 1547, 'never': 1328, 'version': 116, 'none': 23}
+date-expiring metrics 1695 ever past expiry while defined 453 (26.7%) median days past expiry 64.8 p90 342 total expired metric-days 56875 share of their alive days 4.6%
+expiry changed at least once 1524 | removed metrics 1080 of 3014
+                                      n  n_post  sens0  post_sens0  uncls_share  ever_exp
+repo                                                                                     
+mozilla-mobile__firefox-ios         738   702.0  0.252       0.265        0.831        87
+mozilla-mobile__fenix               606   324.0  0.526       0.985        0.184       103
+mozilla__fxa                        433   419.0  0.995       1.000        0.000         0
+mozilla-mobile__mozilla-vpn-client  270   261.0  1.000       1.000        0.000        10
+mozilla__application-services       171   155.0  0.895       0.987        0.048        30
+mozilla-mobile__android-components  153    27.0  0.163       0.926        0.264        69
+mozilla-mobile__focus-android       129   124.0  0.992       1.000        0.012         0
+mozilla__glean                       83    57.0  0.687       1.000        0.070         2
+mozilla__firefox-translations        72    32.0  1.000       1.000        0.000        66
+mozilla-services__mars-telemetry     52    10.0  0.192       1.000        0.725         0
+mozilla-mobile__focus-ios            48    33.0  0.688       0.576        0.221        43
+post-adoption unclassified at creation by repo size>=40: {'mozilla-mobile__android-components': '2/27', 'mozilla-mobile__fenix': '5/324', 'mozilla-mobile__firefox-ios': '516/702', 'mozilla-mobile__focus-android': '0/124', 'mozilla-mobile__focus-ios': '14/33', 'mozilla-mobile__mozilla-vpn-client': '0/261', 'mozilla-services__mars-telemetry': '0/10', 'mozilla__application-services': '2/155', 'mozilla__firefox-translations': '0/32', 'mozilla__fxa': '0/419', 'mozilla__glean': '0/57'}
+
+reclassified after first classification: 17 of 2244 (0.8%)
+sensitivity values (last): {'interaction': 1620, '': 806, 'technical': 427, 'interaction,technical': 128, 'web_activity': 17, 'highly_sensitive': 8, 'stored_content': 4, 'highly_sensitive,technical': 2}
+project-level at-creation rates (n_post>=10): 16 [0.0, 0.0, 0.265, 0.576, 0.926, 0.985, 0.987, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+projects with >=10 items: 22 ; >=40: 11

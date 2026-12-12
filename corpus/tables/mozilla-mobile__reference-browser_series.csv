@@ -1,0 +1,10 @@
+repo,commit,t,date,files,metrics,nocls,expired,norev,noown
+mozilla-mobile__reference-browser,1cc8dbf12dd1cd30db0725ed27764cc00a51c504,1547126531,2019-01-10,1,0,0,0,0,0
+mozilla-mobile__reference-browser,3d5add02e5d8510534fbf2a1b27f5cab4deb5210,1547126531,2019-01-10,0,0,0,0,0,0
+mozilla-mobile__reference-browser,9634c80a7c96d2c9fa7fabe832f68e07891828ea,1554303013,2019-04-03,1,1,1,0,0,0
+mozilla-mobile__reference-browser,790b0bbd34ee8811411342fcfbf7dcac9adf2560,1562981510,2019-07-13,1,2,2,0,0,0
+mozilla-mobile__reference-browser,c0dc290d776dfa579fd1c752682fd1ee5dcf6009,1562981510,2019-07-13,1,2,2,0,0,0
+mozilla-mobile__reference-browser,ce744eff84942d52829ee20aaaaf8f0018ce2370,1562981510,2019-07-13,1,2,2,0,0,0
+mozilla-mobile__reference-browser,bd91c9908cd601fb29f49bdf9281977996d6800e,1566482089,2019-08-22,1,1,1,0,0,0
+mozilla-mobile__reference-browser,c018e81eb16f5688181452a9b9edd6cc7f0073be,1571313902,2019-10-17,1,0,0,0,0,0
+mozilla-mobile__reference-browser,61c33152cf6970435071ad631910ee8475a81d17,1645381681,2022-02-20,1,0,0,0,0,0

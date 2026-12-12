@@ -1,0 +1,14 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+MozillaSocial__elk,page.load,telemetry/metrics.yaml,event,1696459075,1697043912,0,1,1,1,1,never,,1696459075,1696459075,1696459075,0.0,0.0,6.77,0,0,0,never,,1702506645,0,web_activity
+MozillaSocial__elk,identifiers.fxa_account_id,telemetry/metrics.yaml,string,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,16.21,0.0,16.21,0,0,1,never,,1702506645,0,
+MozillaSocial__elk,identifiers.mastodon_account_id,telemetry/metrics.yaml,string,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,identifiers.mastodon_account_handle,telemetry/metrics.yaml,string,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,identifiers.mastodon_instance_domain,telemetry/metrics.yaml,string,1697043912,1697060584,0,0,1,1,1,never,,,1697043912,1697043912,0.19,0.0,0.19,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,identifiers.adjust_device_id,telemetry/metrics.yaml,string,1697043912,1697060584,0,0,1,1,1,never,,,1697043912,1697043912,0.19,0.0,0.19,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,identifiers.user_agent,telemetry/metrics.yaml,string,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,ui.impression,telemetry/metrics.yaml,event,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,ui.engagement,telemetry/metrics.yaml,event,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,web.page_url,telemetry/metrics.yaml,string,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,web.referrer_url,telemetry/metrics.yaml,string,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,web.page_view,telemetry/metrics.yaml,event,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,
+MozillaSocial__elk,web.link_click,telemetry/metrics.yaml,event,1697043912,,1,0,1,1,1,never,,,1697043912,1697043912,63.23,0.0,63.23,0,0,0,never,,1702506645,0,

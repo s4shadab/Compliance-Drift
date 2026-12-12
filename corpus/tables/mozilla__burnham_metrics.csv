@@ -1,0 +1,13 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla__burnham,metrics.search_count,data/metrics.yaml,labeled_counter,1572885198,1572887384,0,0,1,1,1,never,,,1572885198,1572885198,0.03,0.0,0.03,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.burnham.search_count,data/metrics.yaml,labeled_counter,1572887384,1576675379,0,0,1,1,1,never,,,1572887384,1572887384,43.84,0.0,43.84,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.burnham.test_run,src/burnham/config/metrics.yaml,string,1580834150,1588237957,0,0,1,1,1,never,,,1580834150,1580834150,85.69,0.0,85.69,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.burnham.test_name,src/burnham/config/metrics.yaml,string,1580834150,1588237957,0,0,1,1,1,never,,,1580834150,1580834150,85.69,0.0,85.69,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.burnham.space_travel,src/burnham/config/metrics.yaml,labeled_counter,1580834150,1588237957,0,0,1,1,1,never,,,1580834150,1580834150,85.69,0.0,85.69,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.burnham.position,src/burnham/config/metrics.yaml,string,1580834150,1588237957,0,0,1,1,1,never,,,1580834150,1580834150,85.69,0.0,85.69,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.run,application/src/burnham/config/metrics.yaml,uuid,1588237957,,1,0,1,1,1,never,,,1588237957,1588237957,687.03,0.0,687.03,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.name,application/src/burnham/config/metrics.yaml,string,1588237957,,1,0,1,1,1,never,,,1588237957,1588237957,687.03,0.0,687.03,0,0,0,never,,1647597448,0,
+mozilla__burnham,technology.space_travel,application/src/burnham/config/metrics.yaml,labeled_counter,1588237957,,1,0,1,1,1,never,,,1588237957,1588237957,687.03,0.0,687.03,0,0,0,never,,1647597448,0,
+mozilla__burnham,mission.identifier,application/src/burnham/config/metrics.yaml,string,1588237957,,1,0,1,1,1,never,,,1588237957,1588237957,687.03,0.0,687.03,0,0,0,never,,1647597448,0,
+mozilla__burnham,mission.status,application/src/burnham/config/metrics.yaml,string,1588237957,,1,0,1,1,1,never,,,1588237957,1588237957,687.03,0.0,687.03,0,0,0,never,,1647597448,0,
+mozilla__burnham,test.airflow_task_id,application/src/burnham/config/metrics.yaml,string,1647597448,,1,0,1,1,1,never,,,1647597448,1647597448,0.0,0.0,0.0,0,0,0,never,,1647597448,0,

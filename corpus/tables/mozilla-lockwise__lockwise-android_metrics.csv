@@ -1,0 +1,2 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla-lockwise__lockwise-android,legacy.ids.client_id,app/metrics.yaml,uuid,1593205850,,1,0,1,1,1,never,,,1593205850,1593205850,0.0,0.0,0.0,0,0,0,never,,1593205850,0,

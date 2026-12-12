@@ -1,0 +1,4 @@
+repo,commit,t,date,files,metrics,nocls,expired,norev,noown
+mozilla__glean_parser,f0d9298981130a11ad08323654fd67f73cd6ddb1,1715097212,2024-05-07,1,5,0,0,0,0
+mozilla__glean_parser,fe658d36482091262b5407fdc45367b585032992,1715161741,2024-05-08,1,5,0,0,0,0
+mozilla__glean_parser,01f16d7ba95b671ed1d9d2afa6706b1de8fb7f0d,1784108645,2026-07-15,1,5,0,0,0,0

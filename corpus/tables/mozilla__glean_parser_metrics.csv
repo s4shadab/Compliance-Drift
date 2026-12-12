@@ -1,0 +1,6 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla__glean_parser,glean.client.annotation.experimentation_id,server_telemetry/sdk-metrics-compat.yaml,string,1715097212,,1,1,1,1,1,never,,1715097212,1715097212,1715097212,0.0,0.0,905.94,0,0,0,never,,1793370546,0,technical
+mozilla__glean_parser,glean.error.invalid_value,server_telemetry/sdk-metrics-compat.yaml,labeled_counter,1715097212,,1,1,1,1,1,never,,1715097212,1715097212,1715097212,0.0,0.0,905.94,0,0,0,never,,1793370546,0,technical
+mozilla__glean_parser,glean.error.invalid_label,server_telemetry/sdk-metrics-compat.yaml,labeled_counter,1715097212,,1,1,1,1,1,never,,1715097212,1715097212,1715097212,0.0,0.0,905.94,0,0,0,never,,1793370546,0,technical
+mozilla__glean_parser,glean.error.invalid_state,server_telemetry/sdk-metrics-compat.yaml,labeled_counter,1715097212,,1,1,1,1,1,never,,1715097212,1715097212,1715097212,0.0,0.0,905.94,0,0,0,never,,1793370546,0,technical
+mozilla__glean_parser,glean.error.invalid_overflow,server_telemetry/sdk-metrics-compat.yaml,labeled_counter,1715097212,,1,1,1,1,1,never,,1715097212,1715097212,1715097212,0.0,0.0,905.94,0,0,0,never,,1793370546,0,technical

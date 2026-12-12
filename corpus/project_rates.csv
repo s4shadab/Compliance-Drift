@@ -1,0 +1,17 @@
+repo,n,q
+MozillaSocial__elk,12,0.0
+MozillaSocial__mozilla-social-android,14,0.0
+mdn__yari,11,1.0
+mozilla-mobile__android-components,27,0.9259259259259259
+mozilla-mobile__fenix,324,0.9845679012345679
+mozilla-mobile__firefox-ios,702,0.26495726495726496
+mozilla-mobile__focus-android,124,1.0
+mozilla-mobile__focus-ios,33,0.5757575757575758
+mozilla-mobile__mozilla-vpn-client,261,1.0
+mozilla-services__mars-telemetry,10,1.0
+mozilla__application-services,155,0.9870967741935484
+mozilla__blurts-server,26,1.0
+mozilla__firefox-translations,32,1.0
+mozilla__fxa,419,1.0
+mozilla__glean,57,1.0
+mozilla__glean.js,14,1.0

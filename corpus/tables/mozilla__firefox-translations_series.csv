@@ -1,0 +1,13 @@
+repo,commit,t,date,files,metrics,nocls,expired,norev,noown
+mozilla__firefox-translations,3eac28288f021dadd3ef96caa6fa79bb38329609,1643306525,2022-01-27,1,40,0,0,0,0
+mozilla__firefox-translations,a99a5ae48be610fbaffdaf874453916b6aca13df,1644006129,2022-02-04,1,40,0,0,0,0
+mozilla__firefox-translations,02dc27b663178746499d092a987ec08c026ee560,1645243504,2022-02-19,1,51,0,0,0,0
+mozilla__firefox-translations,5ea7f1180251b9f79e7ef69d4076a9178d59734a,1645560235,2022-02-22,1,51,0,0,0,0
+mozilla__firefox-translations,9e2cef655255e0f1e09665f06b82ba89dd780799,1646294831,2022-03-03,1,50,0,0,0,0
+mozilla__firefox-translations,6d0e4aef2f48f1c9b9359b9e15f2c2f76ea326e4,1647471304,2022-03-16,1,57,0,0,0,0
+mozilla__firefox-translations,48ca96492153123071584043fb43ab489730b461,1647970183,2022-03-22,1,60,0,0,0,0
+mozilla__firefox-translations,7fa819283fdbb867fcde83b1b4a5b93a77c3212c,1648265231,2022-03-26,1,61,0,0,0,0
+mozilla__firefox-translations,87aa5ce4d7939a1c346da0099d334d182497abda,1649285657,2022-04-06,1,62,0,0,0,0
+mozilla__firefox-translations,3506d0636ed39e1d794368535e785cfffb3413dd,1649377343,2022-04-08,1,65,0,0,0,0
+mozilla__firefox-translations,3627b8cf89c2fb1c5dbe9b1812c0272bf8caecb7,1655153119,2022-06-13,1,66,0,0,0,0
+mozilla__firefox-translations,5ee9d7b3c42c6d6a91969caaeb455f34aa83b2fc,1665684484,2022-10-13,1,66,0,0,0,0

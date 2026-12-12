@@ -1,0 +1,12 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla__mozregression,usage.variant,mozregression/metrics.yaml,string,1586357939,,1,0,1,1,1,never,,,1586357939,1586357939,1160.17,0.0,1160.17,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.app,mozregression/metrics.yaml,string,1586357939,,1,0,1,1,1,never,,,1586357939,1586357939,1160.17,0.0,1160.17,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.build_type,mozregression/metrics.yaml,string,1594737596,,1,0,1,1,1,never,,,1594737596,1594737596,1063.18,0.0,1063.18,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.good_date,mozregression/metrics.yaml,datetime,1594737596,,1,0,1,1,1,never,,,1594737596,1594737596,1063.18,0.0,1063.18,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.bad_date,mozregression/metrics.yaml,datetime,1594737596,,1,0,1,1,1,never,,,1594737596,1594737596,1063.18,0.0,1063.18,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.launch_date,mozregression/metrics.yaml,datetime,1594737596,,1,0,1,1,1,never,,,1594737596,1594737596,1063.18,0.0,1063.18,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.mac_version,mozregression/metrics.yaml,string,1686596613,,1,0,1,1,1,never,,,1686596613,1686596613,0.0,0.0,0.0,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.windows_version,mozregression/metrics.yaml,string,1686596613,,1,0,1,1,1,never,,,1686596613,1686596613,0.0,0.0,0.0,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.linux_version,mozregression/metrics.yaml,string,1686596613,,1,0,1,1,1,never,,,1686596613,1686596613,0.0,0.0,0.0,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.linux_distro,mozregression/metrics.yaml,string,1686596613,,1,0,1,1,1,never,,,1686596613,1686596613,0.0,0.0,0.0,0,0,0,never,,1686596613,0,
+mozilla__mozregression,usage.python_version,mozregression/metrics.yaml,string,1686596613,,1,0,1,1,1,never,,,1686596613,1686596613,0.0,0.0,0.0,0,0,0,never,,1686596613,0,

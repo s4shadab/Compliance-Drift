@@ -1,0 +1,7 @@
+repositories 37 items 3014
+enforced fields more complete than classification: 26 equal: 11 less: 0
+one-sided Wilcoxon signed-rank: W = 351, exact p = 1.49e-08
+median difference over repositories: 0.732
+items with review and no classification: 1204 | classification and no review: 4
+McNemar exact p = 0
+repositories with at least ten items: 22 | owner complete: 22 | review complete: 20 | classification 0: 5 | classification >= 0.99: 7

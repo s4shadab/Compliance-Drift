@@ -1,0 +1,10 @@
+repo,metric,path,type,t_first,t_removed,alive,sens0,rev0,own0,bugs0,exp_kind0,exp0,t_sens,t_rev,t_own,uncls_days,exp_days,alive_days,ever_exp,n_exp_change,revived,exp_kind_last,exp_last,t_end,n_sens_change,sens_last
+mozilla__fx-private-relay,email_mask.deleted,telemetry/glean/relay-server-metrics.yaml,event,1709921712,,1,1,1,1,1,never,,1709921712,1709921712,1709921712,0.0,0.0,517.85,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,email_mask.created,telemetry/glean/relay-server-metrics.yaml,event,1709921712,,1,1,1,1,1,never,,1709921712,1709921712,1709921712,0.0,0.0,517.85,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,email_mask.label_updated,telemetry/glean/relay-server-metrics.yaml,event,1709921712,,1,1,1,1,1,never,,1709921712,1709921712,1709921712,0.0,0.0,517.85,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,email.forwarded,telemetry/glean/relay-server-metrics.yaml,event,1709921712,,1,1,1,1,1,never,,1709921712,1709921712,1709921712,0.0,0.0,517.85,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,email.blocked,telemetry/glean/relay-server-metrics.yaml,event,1709921712,,1,1,1,1,1,never,,1709921712,1709921712,1709921712,0.0,0.0,517.85,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,api.accessed,telemetry/glean/relay-server-metrics.yaml,event,1744729530,,1,1,1,1,1,never,,1744729530,1744729530,1744729530,0.0,0.0,114.98,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,phone.text_received,telemetry/glean/relay-server-metrics.yaml,event,1744729530,,1,1,1,1,1,never,,1744729530,1744729530,1744729530,0.0,0.0,114.98,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,phone.call_received,telemetry/glean/relay-server-metrics.yaml,event,1744729530,,1,1,1,1,1,never,,1744729530,1744729530,1744729530,0.0,0.0,114.98,0,0,0,never,,1754663635,0,interaction
+mozilla__fx-private-relay,email_mask.blocking_updated,telemetry/glean/relay-server-metrics.yaml,event,1754663635,,1,1,1,1,1,never,,1754663635,1754663635,1754663635,0.0,0.0,0.0,0,0,0,never,,1754663635,0,interaction

@@ -1,0 +1,5 @@
+repo,commit,t,date,files,metrics,nocls,expired,norev,noown
+mozilla-services__syncstorage-rs,d23133101f5367e2070a0cc5b711e756f36f5b72,1728684411,2024-10-11,1,5,5,0,0,0
+mozilla-services__syncstorage-rs,c8ec7cab68d132a8d2a3230c49627db5da62db63,1729882894,2024-10-25,1,5,5,0,0,0
+mozilla-services__syncstorage-rs,9e9869ee0605d0610d6c94bf6185eb1eabd6b6a2,1732662278,2024-11-26,1,5,5,0,0,0
+mozilla-services__syncstorage-rs,8363f82d4197923e8ee1062de849d2c61e467db4,1732737230,2024-11-27,1,5,5,0,0,0
