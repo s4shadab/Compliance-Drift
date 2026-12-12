@@ -1,0 +1,20 @@
+== mislabel_default
+  none        exposure    2,620,328 +/-   928,903 (100.00% of none)  unresolved   2745.3  false alerts     0.0
+  cal365      exposure      690,366 +/-   171,967 ( 26.35% of none)  unresolved    745.9  false alerts   126.4
+  cal180      exposure      334,121 +/-    68,423 ( 12.75% of none)  unresolved    598.3  false alerts   133.3
+  cal90       exposure      174,081 +/-    35,660 (  6.64% of none)  unresolved    444.1  false alerts   140.3
+  cal30       exposure       73,798 +/-    18,568 (  2.82% of none)  unresolved    249.5  false alerts   177.7
+  structural  exposure      169,246 +/-    12,629 (  6.46% of none)  unresolved    180.7  false alerts  7385.3
+  release     exposure          727 +/-     1,078 (  0.03% of none)  unresolved      0.3  false alerts   219.9
+  reduction release vs structural: 99.53% +/- 0.72 (min 93.09); lower in 20/20 seeds
+  reduction release vs cal30: 99.30% +/- 0.97 (min 90.57); lower in 20/20 seeds
+== mislabel_observed
+  none        exposure    2,492,579 +/-   939,799 (100.00% of none)  unresolved   2607.8  false alerts     0.0
+  cal365      exposure      653,758 +/-   173,847 ( 26.23% of none)  unresolved    699.8  false alerts   126.4
+  cal180      exposure      315,860 +/-    69,079 ( 12.67% of none)  unresolved    561.8  false alerts   133.3
+  cal90       exposure      164,211 +/-    35,928 (  6.59% of none)  unresolved    417.9  false alerts   140.3
+  cal30       exposure       69,186 +/-    18,529 (  2.78% of none)  unresolved    236.6  false alerts   177.7
+  structural  exposure       12,695 +/-     3,586 (  0.51% of none)  unresolved     12.6  false alerts  7511.1
+  release     exposure           11 +/-        14 (  0.00% of none)  unresolved      0.0  false alerts   219.9
+  reduction release vs structural: 99.90% +/- 0.13 (min 98.78); lower in 20/20 seeds
+  reduction release vs cal30: 99.98% +/- 0.02 (min 99.84); lower in 20/20 seeds

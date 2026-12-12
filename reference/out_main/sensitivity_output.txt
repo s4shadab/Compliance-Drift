@@ -1,0 +1,17 @@
+correlated naming strategy exposure residual false_alerts
+False informative none:context 6887336 6927.8 0.0
+False informative release:context 6401 1.2 232.8
+False informative release:value 133241 131.6 382.4
+False informative structural:context 177600 182.0 1502.4
+False opaque none:context 6887336 6927.8 0.0
+False opaque release:context 6641 1.2 232.8
+False opaque release:value 133241 131.6 382.4
+False opaque structural:context 177600 182.0 1502.4
+True informative none:context 6935473 6947.4 0.0
+True informative release:context 37076 42.8 232.8
+True informative release:value 146477 133.2 382.4
+True informative structural:context 219570 198.0 1490.6
+True opaque none:context 6935473 6947.4 0.0
+True opaque release:context 37157 42.8 232.8
+True opaque release:value 146477 133.2 382.4
+True opaque structural:context 219570 198.0 1490.6
